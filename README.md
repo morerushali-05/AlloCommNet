@@ -1,4 +1,4 @@
-# AlloCommNet
+# AlloCommNet (In Progress)
 
 **An Integrated Multi-Layer Network Framework for Deciphering Allosteric Communication Pathways from Molecular Dynamics Simulations**
 ## Overview
