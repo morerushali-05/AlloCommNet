@@ -7,10 +7,6 @@ import pandas as pd
 def load_and_clean_trajectory(
     topology_path, trajectory_path=None, stride=10, output_dir="cleaned_data"
 ):
-    """
-    Loads an MD trajectory, strips solvent/ions, aligns C-alpha atoms to frame 0,
-    and exports a lightweight protein-only trajectory to prevent cloud RAM crashes.
-    """
     os.makedirs(output_dir, exist_ok=True)
 
     # Load topology + trajectory if provided, otherwise load single PDB
