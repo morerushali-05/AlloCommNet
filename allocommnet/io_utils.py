@@ -50,10 +50,6 @@ def load_and_clean_trajectory(
 
 
 def compute_baseline_dynamics(universe):
-    """
-    Computes backbone RMSD over time (vs. frame 0) and per-residue C-alpha RMSF
-    (aligned to the average structure).
-    """
     if len(universe.trajectory) < 2:
         raise ValueError(
             "Trajectory requires at least 2 frames for RMSD/RMSF analysis."
